@@ -3,6 +3,7 @@ This project helps in visualizing price data of multiple stocks together for ana
 
 ## Data Files 
 [stock_prices.csv](https://github.com/user-attachments/files/36284230/stock_prices.csv)
+
 [full_ticker_names.csv](https://github.com/user-attachments/files/36284234/full_ticker_names.csv)
 
 ## Project Objective 
